@@ -1,3 +1,5 @@
+https://plume-peridot-ebe.notion.site/Git-flow-5844581257da4f1b93d0b0e27446df44
+
 Какая основная ветка?
 
 Какая ветка для разработки, куда будут сливаться другие ветки через pull request
