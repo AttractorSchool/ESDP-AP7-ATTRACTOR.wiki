@@ -1,0 +1,1 @@
+https://pythonpip.ru/django/registratsiya-polzovatelya-django-s-podtverzhdeniem-po-email
