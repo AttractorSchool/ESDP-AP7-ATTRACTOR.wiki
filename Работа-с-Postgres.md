@@ -51,3 +51,17 @@
 Затем применить миграции для созданию таблиц и полей
  `python manage.py makemigrations accounts`
  `python manage.py migrate accounts   `    
+
+
+
+# Дополнительные ссылки
+## Установка posgresql и установка pgAdmin:
+https://www.youtube.com/watch?v=kWUW3sMK0Mk
+### Ссылка на док. из видео с командами:
+https://www.pgadmin.org/download/pgadmin-4-apt/
+## Устранение ошибки при установке psycopg2:
+https://bobbyhadz.com/blog/python-failed-building-wheel-for-psycopg2
+
+
+
+
