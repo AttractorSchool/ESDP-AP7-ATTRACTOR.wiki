@@ -15,33 +15,31 @@
  pip install Django psycopg2
 
 В нижней части файла вы увидите раздел DATABASES, который выглядит следующим образом:
+```
+DATABASES = {
 
-`DATABASES = {`
-
-    `'default': {`
-            `'ENGINE': 'django.db.backends.sqlite3',`
-            `'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),`
-    `}`
-`}`
-
+    'default': {
+            'ENGINE': 'django.db.backends.sqlite3',
+            'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+    }
+}
+```
 В настоящее время по умолчанию используется БД SQLite. Нужно изменить это, чтобы он использовал PostgreSQL.
 
 Во-первых, измените движок, чтобы он использовал адаптер postgresql вместо sqlite3. В качестве NAME укажите имя вашей базы данных (в данном примере она называется myproject). Также вам необходимо добавить учетные данные. Укажите имя пользователя, пароль и хост для подключения. Параметр port оставьте пустым, чтобы использовать значение по умолчанию:
 
-`DATABASES = {`
-
-    `'default': {`
-
-        `'ENGINE': 'django.db.backends.postgresql',`
-
-        `'NAME': 'myproject',`
-        `'USER': 'myprojectuser',`
-        `'PASSWORD': 'password',`
-        `'HOST': 'localhost',`
-        `'PORT': '',`
-    `}`
-`}`
-
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'myproject',
+        'USER': 'myprojectuser',
+        'PASSWORD': 'password',
+        'HOST': 'localhost',
+        'PORT': '',
+    }
+}
+```
 При установке пакетов на новой машине:
 `pip install -r requirements.txt`
 
@@ -49,9 +47,10 @@
 `python manage.py migrate `     
 
 Затем применить миграции для созданию таблиц и полей
- `python manage.py makemigrations accounts`
- `python manage.py migrate accounts   `    
-
+```
+python manage.py makemigrations accounts
+python manage.py migrate accounts  
+```
 
 
 # Дополнительные ссылки
