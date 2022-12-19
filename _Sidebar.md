@@ -1,7 +1,8 @@
 #  Навигация
 
 ### О проекте
-[О проекте Enemi](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%9E-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5)
+* [О проекте Enemi](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%9E-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B5)
+* [Структура базы данных](https://drawsql.app/teams/rash-1/diagrams/enimi)
 
 ### Инструкции
 
