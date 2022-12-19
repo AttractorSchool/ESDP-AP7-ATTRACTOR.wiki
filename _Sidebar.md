@@ -24,7 +24,7 @@
 * [И2 Отчет о встрече с заказчиком](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%98%D1%82%D0%B5%D1%80%232.-%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%BE-%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B5-%D1%81-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D1%87%D0%B8%D0%BA%D0%BE%D0%BC-14.12.2022)
 
 ### Материалы команды
-* [Материалы команды](https://docs.google.com/spreadsheets/d/19GpBrrBFInGKCE4jpMEkl72_SwjFqdGZRM-CeJVq-8s/edit#gid=638327379)
+* [Устав](https://docs.google.com/spreadsheets/d/19GpBrrBFInGKCE4jpMEkl72_SwjFqdGZRM-CeJVq-8s/edit#gid=638327379)
 * [Занятия ESDP](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B)
 
 
