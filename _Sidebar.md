@@ -32,3 +32,6 @@
 
 ### Road map
 * [Road Map](https://docs.google.com/spreadsheets/d/1QCel-tD0TsjHG81Fitf-goERgIhVn_dadAVQrBKMx-c/edit#gid=262791668)
+
+### Материалы группы
+* [Материалы группы](https://docs.google.com/spreadsheets/u/1/d/19GpBrrBFInGKCE4jpMEkl72_SwjFqdGZRM-CeJVq-8s/edit#gid=1280396704)
