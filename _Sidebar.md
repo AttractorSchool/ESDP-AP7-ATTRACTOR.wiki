@@ -29,3 +29,6 @@
 
 ### Материалы проекта
 * [Стандарты разработки](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/Стандарты-разработки)
+
+### Road map
+* [Road Map](https://docs.google.com/spreadsheets/d/1QCel-tD0TsjHG81Fitf-goERgIhVn_dadAVQrBKMx-c/edit#gid=262791668)
