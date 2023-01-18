@@ -24,6 +24,7 @@
 * [Занятия ESDP](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B8-%D0%BD%D0%B0-%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D1%8F-%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B)
 * [Заметки для расширения проекта](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8-%D0%B4%D0%BB%D1%8F-%D1%80%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
 * [Структура базы данных](https://drawsql.app/teams/rash-1/diagrams/enimi)
+* [Материалы группы](https://docs.google.com/spreadsheets/u/1/d/19GpBrrBFInGKCE4jpMEkl72_SwjFqdGZRM-CeJVq-8s/edit#gid=1280396704)
 * [Отчеты](https://github.com/ladukwek/ESDP-AP7-ATTRACTOR/wiki/%D0%9E%D1%82%D1%87%D0%B5%D1%82%D1%8B)
 
 
@@ -32,6 +33,3 @@
 
 ### Road map
 * [Road Map](https://docs.google.com/spreadsheets/d/1QCel-tD0TsjHG81Fitf-goERgIhVn_dadAVQrBKMx-c/edit#gid=262791668)
-
-### Материалы группы
-* [Материалы группы](https://docs.google.com/spreadsheets/u/1/d/19GpBrrBFInGKCE4jpMEkl72_SwjFqdGZRM-CeJVq-8s/edit#gid=1280396704)
